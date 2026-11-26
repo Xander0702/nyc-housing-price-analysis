@@ -3,7 +3,7 @@
 An Excel + Power BI project analyzing New York City residential home prices and sales from 2022 to Q3 2026, by quarter, borough, property type and neighborhood.
 
 
-(images/dashboard.png)
+
 
 ## Business questions
 
